@@ -1,7 +1,6 @@
 # Colour Name to Hex Code Lookup
 
 ## 👩‍💻 Student Details
-
 * Name: Soujanya S Kulkarni
 * USN: 2BL23CS147
 
@@ -39,7 +38,10 @@ Note: URL may vary depending on project deployment name in Tomcat.
 
 ## 📸 Screenshots
 
-Screenshots are available in the screenshots folder.
+<img width="188" height="233" alt="java" src="https://github.com/user-attachments/assets/a29c0922-763b-4281-a89f-17e2715f05b6" />
+
+<img width="311" height="337" alt="java2" src="https://github.com/user-attachments/assets/3adaa8c8-9add-4e7b-9f15-8203ad55699a" />
+
 
 ## ✅ Output
 
